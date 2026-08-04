@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Dark Claymorphism Cards */
+  .clay-card {
+    background: linear-gradient(145deg, rgba(38, 38, 38, 0.9), rgba(23, 23, 23, 0.95));
+    border-radius: 1.5rem;
+    box-shadow: 
+      8px 12px 24px -4px rgba(0, 0, 0, 0.6),
+      -6px -6px 16px rgba(255, 255, 255, 0.05),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.12),
+      inset -3px -3px 6px rgba(0, 0, 0, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .clay-card-hover {
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .clay-card-hover:hover {
+    transform: translateY(-4px) scale(1.01);
+    box-shadow: 
+      12px 18px 32px -4px rgba(0, 0, 0, 0.7),
+      -8px -8px 20px rgba(255, 255, 255, 0.08),
+      inset 2px 2px 6px rgba(255, 255, 255, 0.2),
+      inset -3px -3px 8px rgba(0, 0, 0, 0.85);
+  }
+
+  /* Amber Clay Primary Button */
+  .clay-btn-primary {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    color: #09090b;
+    border-radius: 1rem;
+    font-weight: 800;
+    box-shadow: 
+      6px 8px 16px -2px rgba(245, 158, 11, 0.4),
+      -4px -4px 12px rgba(255, 255, 255, 0.1),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.5),
+      inset -2px -2px 4px rgba(180, 83, 9, 0.6);
+    transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .clay-btn-primary:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 
+      8px 12px 20px -2px rgba(245, 158, 11, 0.5),
+      -4px -4px 14px rgba(255, 255, 255, 0.15),
+      inset 2px 2px 6px rgba(255, 255, 255, 0.6),
+      inset -2px -2px 5px rgba(180, 83, 9, 0.7);
+  }
+  .clay-btn-primary:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 
+      inset 3px 3px 6px rgba(180, 83, 9, 0.8),
+      inset -2px -2px 4px rgba(255, 255, 255, 0.4);
+  }
+
+  /* Secondary Clay Button */
+  .clay-btn-secondary {
+    background: linear-gradient(145deg, #262626, #171717);
+    color: #e5e5e5;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 
+      5px 7px 14px rgba(0, 0, 0, 0.5),
+      -4px -4px 10px rgba(255, 255, 255, 0.04),
+      inset 2px 2px 3px rgba(255, 255, 255, 0.12),
+      inset -2px -2px 4px rgba(0, 0, 0, 0.6);
+    transition: all 0.2s ease;
+  }
+  .clay-btn-secondary:hover {
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 
+      7px 10px 18px rgba(0, 0, 0, 0.6),
+      -4px -4px 12px rgba(255, 255, 255, 0.08),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.2),
+      inset -2px -2px 5px rgba(0, 0, 0, 0.7);
+  }
+
+  /* Emergency Red Clay Button */
+  .clay-btn-danger {
+    background: linear-gradient(135deg, #f43f5e, #e11d48);
+    color: #ffffff;
+    border-radius: 1rem;
+    font-weight: 800;
+    box-shadow: 
+      6px 8px 16px -2px rgba(225, 29, 72, 0.4),
+      -4px -4px 12px rgba(255, 255, 255, 0.1),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.4),
+      inset -2px -2px 4px rgba(159, 18, 57, 0.7);
+    transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .clay-btn-danger:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 
+      8px 12px 20px -2px rgba(225, 29, 72, 0.5),
+      inset 2px 2px 5px rgba(255, 255, 255, 0.5),
+      inset -2px -2px 5px rgba(159, 18, 57, 0.8);
+  }
+
+  /* Inset Clay Input Fields */
+  .clay-input {
+    background: #121212;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 
+      inset 3px 3px 6px rgba(0, 0, 0, 0.8),
+      inset -2px -2px 4px rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+  }
+  .clay-input:focus {
+    outline: none;
+    border-color: rgba(245, 158, 11, 0.6);
+    box-shadow: 
+      inset 3px 3px 6px rgba(0, 0, 0, 0.8),
+      inset -2px -2px 4px rgba(255, 255, 255, 0.05),
+      0 0 0 3px rgba(245, 158, 11, 0.2);
+  }
+
+  /* Clay Badges / Chips */
+  .clay-badge {
+    background: linear-gradient(145deg, rgba(245, 158, 11, 0.2), rgba(217, 119, 6, 0.1));
+    border-radius: 9999px;
+    box-shadow: 
+      3px 4px 8px rgba(0, 0, 0, 0.4),
+      inset 1px 1px 2px rgba(255, 255, 255, 0.2),
+      inset -1px -1px 2px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+  }
+}

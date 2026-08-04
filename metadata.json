@@ -1,0 +1,6 @@
+{
+  "name": "French Lion Garage - Nairobi",
+  "description": "Premier auto repair, diagnostic, and maintenance garage along Thika Road near Roysambu Power Plant, Nairobi. Featuring AI car diagnostics, lazy loaded service catalogue, online bookings, and emergency roadside dispatch.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
