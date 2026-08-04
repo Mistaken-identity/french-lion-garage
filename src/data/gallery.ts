@@ -17,10 +17,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "gal-3",
-    title: "Emergency Breakdown Recovery Unit",
+    title: "Thika Road Breakdown Recovery Unit",
     category: "Emergency",
-    imageUrl: "/src/assets/images/roadside_assistance_1785851002828.jpg",
-    caption: "24/7 Roadside recovery vehicle on standby along Thika Superhighway."
+    imageUrl: "/src/assets/images/thika_road_tow_truck_1785873168185.jpg",
+    caption: "Flatbed tow truck recovering a car along the Thika Superhighway near Roysambu."
   },
   {
     id: "gal-4",

@@ -84,8 +84,20 @@ export const EmergencySection: React.FC = () => {
     <section id="emergency" className="py-16 bg-neutral-950 text-white border-b border-neutral-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="bg-gradient-to-br from-rose-950/80 via-neutral-900 to-neutral-950 border border-rose-800/60 rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+        <div className="bg-gradient-to-br from-rose-950/90 via-neutral-900/95 to-neutral-950 border border-rose-800/60 rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
           
+          {/* Background Image of Tow Truck pulling car on Thika Road */}
+          <div className="absolute inset-0 z-0 opacity-25 mix-blend-luminosity">
+            <img
+              src="/src/assets/images/thika_road_tow_truck_1785873168185.jpg"
+              alt="Breakdown Tow Truck Pulling Car on Thika Road Nairobi"
+              className="w-full h-full object-cover object-center filter brightness-90 contrast-110"
+              referrerPolicy="no-referrer"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-neutral-950 via-neutral-950/90 to-neutral-950/70" />
+            <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-rose-950/40" />
+          </div>
+
           {/* Subtle Ambient Glow */}
           <div className="absolute top-0 right-0 w-96 h-96 bg-rose-600/10 rounded-full blur-3xl pointer-events-none" />
 
