@@ -1,6 +1,82 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Star, MessageSquare, Plus, CheckCircle2, ThumbsUp, Car, Sparkles, X } from 'lucide-react';
 import { ReviewItem } from '../types';
+
+interface ReviewCardProps {
+  rev: ReviewItem;
+  index: number;
+}
+
+const ReviewCard: React.FC<ReviewCardProps> = ({ rev, index }) => {
+  const [isVisible, setIsVisible] = useState(false);
+  const cardRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          if (cardRef.current) observer.unobserve(cardRef.current);
+        }
+      },
+      { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
+    );
+
+    if (cardRef.current) {
+      observer.observe(cardRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div
+      ref={cardRef}
+      style={{ transitionDelay: `${(index % 3) * 100}ms` }}
+      className={`clay-card p-5 space-y-4 shadow-lg flex flex-col justify-between transition-all duration-700 ease-out transform ${
+        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+      }`}
+    >
+      <div className="space-y-3">
+        {/* Author & Stars */}
+        <div className="flex items-start justify-between">
+          <div>
+            <h3 className="font-bold text-white text-sm flex items-center gap-1.5">
+              {rev.author}
+              {rev.verified && (
+                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" title="Verified Customer" />
+              )}
+            </h3>
+            <p className="text-[11px] text-neutral-400 flex items-center gap-1 mt-0.5">
+              <Car className="w-3 h-3 text-amber-400" />
+              {rev.vehicle}
+            </p>
+          </div>
+
+          <span className="text-[10px] text-neutral-500">{rev.date}</span>
+        </div>
+
+        <div className="flex text-amber-400">
+          {[...Array(rev.rating)].map((_, i) => (
+            <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+          ))}
+        </div>
+
+        <p className="text-xs text-neutral-300 leading-relaxed italic">
+          "{rev.comment}"
+        </p>
+      </div>
+
+      <div className="pt-3 border-t border-neutral-800/80 flex items-center justify-between text-[11px] text-neutral-500">
+        <span>Verified Google Review</span>
+        <span className="flex items-center gap-1 text-emerald-400">
+          <ThumbsUp className="w-3 h-3" />
+          Helpful
+        </span>
+      </div>
+    </div>
+  );
+};
 
 export const ReviewsSection: React.FC = () => {
   const [reviews, setReviews] = useState<ReviewItem[]>([]);
@@ -94,51 +170,8 @@ export const ReviewsSection: React.FC = () => {
 
         {/* Reviews Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {reviews.map((rev) => (
-            <div
-              key={rev.id}
-              className="clay-card p-5 space-y-4 shadow-lg flex flex-col justify-between"
-            >
-              <div className="space-y-3">
-                
-                {/* Author & Stars */}
-                <div className="flex items-start justify-between">
-                  <div>
-                    <h3 className="font-bold text-white text-sm flex items-center gap-1.5">
-                      {rev.author}
-                      {rev.verified && (
-                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" title="Verified Customer" />
-                      )}
-                    </h3>
-                    <p className="text-[11px] text-neutral-400 flex items-center gap-1 mt-0.5">
-                      <Car className="w-3 h-3 text-amber-400" />
-                      {rev.vehicle}
-                    </p>
-                  </div>
-
-                  <span className="text-[10px] text-neutral-500">{rev.date}</span>
-                </div>
-
-                <div className="flex text-amber-400">
-                  {[...Array(rev.rating)].map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-                  ))}
-                </div>
-
-                <p className="text-xs text-neutral-300 leading-relaxed italic">
-                  "{rev.comment}"
-                </p>
-              </div>
-
-              <div className="pt-3 border-t border-neutral-800/80 flex items-center justify-between text-[11px] text-neutral-500">
-                <span>Verified Google Review</span>
-                <span className="flex items-center gap-1 text-emerald-400">
-                  <ThumbsUp className="w-3 h-3" />
-                  Helpful
-                </span>
-              </div>
-
-            </div>
+          {reviews.map((rev, idx) => (
+            <ReviewCard key={rev.id} rev={rev} index={idx} />
           ))}
         </div>
 
