@@ -30,7 +30,7 @@ export const Footer: React.FC = () => {
                   <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
                 ))}
               </div>
-              <span>4.6 / 5.0 (29 Google Reviews)</span>
+              <span>4.6 / 5.0 (26 Google Reviews)</span>
             </div>
           </div>
 
