@@ -97,7 +97,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
               />
             </div>
 
-            {/* Peugeot / European Filter Toggle */}
+            {/**/}
             <button
               onClick={() => {
                 setPeugeotOnly(!peugeotOnly);
