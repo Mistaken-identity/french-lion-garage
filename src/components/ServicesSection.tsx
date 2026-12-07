@@ -90,7 +90,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                 value={searchQuery}
                 onChange={(e) => {
                   setSearchQuery(e.target.value);
-                  setVisibleCount(4); // Reset lazy load count on search
+                  setVisibleCount(4); // Reset lazy load
                 }}
                 placeholder="Search services (e.g. Brake, DPF, Oil, Scan)..."
                 className="clay-input w-full pl-10 pr-4 py-2.5 text-xs placeholder-neutral-500"
