@@ -95,7 +95,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-neutral-800/80 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-500 gap-3">
-          <p>© {new Date().getFullYear()} French Lion Garage, Roysambu Nairobi. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} French Lion Garage. All rights reserved.</p>
           <div className="flex items-center gap-2">
             <Shield className="w-4 h-4 text-emerald-400" />
             <span>Official Google Maps Listed Business • QVMW+R5 Nairobi</span>
