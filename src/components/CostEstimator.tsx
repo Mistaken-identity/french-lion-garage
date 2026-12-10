@@ -105,7 +105,7 @@ export const CostEstimator: React.FC<CostEstimatorProps> = ({ onBookEstimatedPac
               </div>
             </div>
 
-            {/* Checkbox Options */}
+            {/* Checkbox*/}
             <div className="space-y-3">
               <label className="block text-xs font-bold text-neutral-400 uppercase tracking-wider">
                 Select Required Services:
