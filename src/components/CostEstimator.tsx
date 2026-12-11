@@ -15,8 +15,8 @@ export const CostEstimator: React.FC<CostEstimatorProps> = ({ onBookEstimatedPac
   ]);
 
   const serviceOptions = [
-    { id: 'Computer OBD-II Diagnostics', name: 'Computer OBD-II Diagnostics & Scan', costKsh: 3500, time: '30 mins' },
-    { id: 'Routine Engine Oil & Filter Change', name: 'Synthetic Oil & Filter Service', costKsh: 6400, time: '45 mins' },
+    { id: 'Computer OBD-II Diagnostics', name: 'Computer OBD-II Diagnostics & Scan', costKsh: 3700, time: '30 mins' },
+    { id: 'Routine Engine Oil & Filter Change', name: 'Synthetic Oil & Filter Service', costKsh: 6500, time: '45 mins' },
     { id: 'Front Brake Pads Replacement', name: 'Front Ceramic Brake Pads Replacement', costKsh: 5500, time: '1.2 hour' },
     { id: 'Peugeot DPF / EGR Carbon Clean', name: 'Peugeot DPF / EGR Valve De-coking', costKsh: 16500, time: '2.5 hours' },
     { id: 'AC Gas Recharge & Leak Test', name: 'AC Refrigerant Refill & Leak Test', costKsh: 4700, time: '45 mins' },
