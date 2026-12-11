@@ -20,7 +20,7 @@ export const CostEstimator: React.FC<CostEstimatorProps> = ({ onBookEstimatedPac
     { id: 'Front Brake Pads Replacement', name: 'Front Ceramic Brake Pads Replacement', costKsh: 5500, time: '1 hour' },
     { id: 'Peugeot DPF / EGR Carbon Clean', name: 'Peugeot DPF / EGR Valve De-coking', costKsh: 16400, time: '2 hours' },
     { id: 'AC Gas Recharge & Leak Test', name: 'AC Refrigerant Refill & Leak Test', costKsh: 4700, time: '45 mins' },
-    { id: 'Suspension Bushing & Shocks Repair', name: 'Suspension & Shock Absorbers Repair', costKsh: 14500, time: '3 hours' },
+    { id: 'Suspension Bushing & Shocks Repair', name: 'Suspension & Shock Absorbers Repair', costKsh: 15000, time: '3 hours' },
     { id: 'Automatic Gearbox ATF Flush', name: 'Automatic Transmission ATF Flush', costKsh: 18000, time: '2 hours' },
     { id: 'Timing Belt & Water Pump Kit', name: 'Engine Timing Belt & Water Pump Kit', costKsh: 25000, time: '4 hours' }
   ];
