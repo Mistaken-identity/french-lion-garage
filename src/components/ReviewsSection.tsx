@@ -127,7 +127,7 @@ export const ReviewsSection: React.FC = () => {
         setIsModalOpen(false);
         setAuthor('');
         setComment('');
-        fetchReviews(); // Refresh review feed
+        fetchReviews(); // Refresh review
       }
     } catch (err) {
       console.error(err);
