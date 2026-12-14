@@ -155,7 +155,7 @@ export const CostEstimator: React.FC<CostEstimatorProps> = ({ onBookEstimatedPac
               <span className="text-xs text-neutral-400 font-medium">{selectedServices.length} Item(s) Selected</span>
             </div>
 
-            {/* Selected Items List */}
+            {/* */}
             <div className="space-y-2 max-h-48 overflow-y-auto pr-1">
               {selectedServices.length === 0 ? (
                 <p className="text-xs text-neutral-500 py-4 text-center italic">No services selected. Click boxes on the left to add items.</p>
