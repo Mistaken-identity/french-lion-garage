@@ -80,7 +80,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiDiag }) => {
               </button>
             </div>
 
-            {/* Quick Guarantees / Highlights */}
+            {/* Quick Guarantees */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-4 border-t border-neutral-800/80 text-xs text-neutral-300">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -98,7 +98,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiDiag }) => {
 
           </div>
 
-          {/* Right Column: Quick Garage Info Card */}
+          {/* Quick Garage Info Card */}
           <div className="lg:col-span-5">
             <div className="clay-card p-6 space-y-5">
               
