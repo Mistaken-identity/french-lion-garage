@@ -11,7 +11,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [peugeotOnly, setPeugeotOnly] = useState<boolean>(false);
-  const [visibleCount, setVisibleCount] = useState<number>(4); // Initial batch for lazy loading
+  const [visibleCount, setVisibleCount] = useState<number>(4); 
   const [isLoadingMore, setIsLoadingMore] = useState<boolean>(false);
   const [activeModalService, setActiveModalService] = useState<ServiceItem | null>(null);
 
@@ -90,7 +90,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                 value={searchQuery}
                 onChange={(e) => {
                   setSearchQuery(e.target.value);
-                  setVisibleCount(4); // Reset lazy load
+                  setVisibleCount(4); 
                 }}
                 placeholder="Search services (e.g. Brake, DPF, Oil, Scan)..."
                 className="clay-input w-full pl-10 pr-4 py-2.5 text-xs placeholder-neutral-500"
@@ -257,7 +257,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
           </div>
         )}
 
-        {/* Lazy Loading Trigger & Skeleton Indicator */}
+        {/* Lazy Loading Trigger and Skeleton Indicator */}
         <div ref={loaderRef} className="py-8 text-center">
           {isLoadingMore && (
             <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-neutral-950 border border-neutral-800 text-amber-400 text-xs font-medium animate-pulse">
@@ -285,7 +285,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
 
       </div>
 
-      {/* Service Detail Modal */}
+      {/* */}
       {activeModalService && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
           <div className="bg-neutral-900 border border-neutral-800 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-6 text-white relative shadow-2xl animate-in fade-in zoom-in duration-200">
