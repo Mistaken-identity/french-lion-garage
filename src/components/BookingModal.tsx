@@ -119,7 +119,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
 
             <form onSubmit={handleSubmit} className="space-y-4 text-xs">
               
-              {/* Customer Info */}
+              {/* */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="block text-neutral-400 font-medium mb-1">Full Name *</label>
@@ -207,7 +207,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 </div>
               </div>
 
-              {/* Service Selection */}
+              {/*  */}
               <div>
                 <label className="block text-neutral-400 font-medium mb-1">Selected Service Package</label>
                 <select
