@@ -45,7 +45,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!customerName || !phone || !vehicleMake) {
-      alert("Please fill in your name, phone number, and vehicle make.");
+      alert("Fill in your name, phone number, and vehicle make.");
       return;
     }
 
@@ -223,7 +223,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 </select>
               </div>
 
-              {/* Date & Time Slot */}
+              {/*  */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="block text-neutral-400 font-medium mb-1">Preferred Date (Mon - Sat)</label>
