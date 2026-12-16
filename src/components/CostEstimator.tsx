@@ -83,7 +83,7 @@ export const CostEstimator: React.FC<CostEstimatorProps> = ({ onBookEstimatedPac
                   <option value="Toyota">Toyota / Lexus</option>
                   <option value="Nissan">Nissan / Infiniti</option>
                   <option value="Subaru">Subaru</option>
-                  <option value="Volkswagen">Volkswagen / Audi</option>
+                  <option value="Volkswagen">Volkswagen </option>
                   <option value="Mercedes">Mercedes-Benz / BMW</option>
                   <option value="Other">Other Car Make</option>
                 </select>
