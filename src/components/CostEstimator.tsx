@@ -148,7 +148,7 @@ export const CostEstimator: React.FC<CostEstimatorProps> = ({ onBookEstimatedPac
 
           </div>
 
-          {/* Estimate Breakdown Card */}
+          {/* */}
           <div className="lg:col-span-5 clay-card p-6 space-y-6">
             <div className="flex items-center justify-between pb-4 border-b border-neutral-800">
               <span className="text-xs font-bold uppercase text-amber-400 tracking-wider">Estimate Summary</span>
