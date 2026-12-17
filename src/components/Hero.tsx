@@ -114,7 +114,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiDiag }) => {
                 </div>
               </div>
 
-              {/* Business Hours List */}
+              {/* */}
               <div className="space-y-2 text-xs">
                 <div className="flex justify-between items-center text-neutral-300 font-medium py-1">
                   <span>Monday - Saturday</span>
@@ -126,7 +126,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiDiag }) => {
                 </div>
               </div>
 
-              {/* Exact Location Note */}
+              {/* */}
               <div className="bg-neutral-950/80 p-3.5 rounded-xl border border-neutral-800/80 text-xs text-neutral-300 flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
                 <div>
@@ -135,7 +135,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiDiag }) => {
                 </div>
               </div>
 
-              {/* Emergency Banner */}
+              {/* */}
               <a
                 href="#emergency"
                 className="block text-center p-3 rounded-xl bg-rose-950/50 border border-rose-800/50 hover:bg-rose-950/80 text-rose-300 text-xs font-bold transition-all"
