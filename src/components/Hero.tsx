@@ -9,7 +9,7 @@ interface HeroProps {
 export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiDiag }) => {
   return (
     <div className="relative bg-neutral-950 text-white overflow-hidden py-12 lg:py-20 border-b border-neutral-800">
-      {/* Background Hero Image with Dark Gradient Overlay */}
+      {/* Background Hero Image*/}
       <div className="absolute inset-0 z-0 opacity-25 scale-105 transition-transform duration-1000">
         <img
           src="/src/assets/images/garage_hero_banner_1785850976432.jpg"
