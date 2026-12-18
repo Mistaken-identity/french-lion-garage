@@ -34,7 +34,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
   const displayedServices = filteredServices.slice(0, visibleCount);
   const hasMore = visibleCount < filteredServices.length;
 
-  // Infinite Scroll / Intersection Observer for Lazy Loading
+  // Infinite Scroll
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -119,7 +119,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                 key={cat}
                 onClick={() => {
                   setSelectedCategory(cat);
-                  setVisibleCount(4); // Reset pagination batch
+                  setVisibleCount(4); 
                 }}
                 className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
                   selectedCategory === cat
