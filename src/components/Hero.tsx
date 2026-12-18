@@ -9,7 +9,7 @@ interface HeroProps {
 export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiDiag }) => {
   return (
     <div className="relative bg-neutral-950 text-white overflow-hidden py-12 lg:py-20 border-b border-neutral-800">
-      {/* Background Hero Image*/}
+      {/* */}
       <div className="absolute inset-0 z-0 opacity-25 scale-105 transition-transform duration-1000">
         <img
           src="/src/assets/images/garage_hero_banner_1785850976432.jpg"
@@ -80,7 +80,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiDiag }) => {
               </button>
             </div>
 
-            {/* Quick Guarantees */}
+            {/* */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-4 border-t border-neutral-800/80 text-xs text-neutral-300">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
