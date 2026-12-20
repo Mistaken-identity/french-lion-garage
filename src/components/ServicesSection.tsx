@@ -30,7 +30,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
     return matchesCategory && matchesSearch && matchesPeugeot;
   });
 
-  // Services to display based on lazy-loaded visibleCount
+  
   const displayedServices = filteredServices.slice(0, visibleCount);
   const hasMore = visibleCount < filteredServices.length;
 
